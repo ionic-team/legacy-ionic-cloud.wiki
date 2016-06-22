@@ -8,6 +8,7 @@ This is a migration guide for existing Ionic v1 apps. The `ionic-platform-web-cl
 ***
 
 * We are deprecating the installation of the Cloud Client via bower. The new `@ionic/cloud` package on npm should be used going forward.
+* We are essentially requiring angular 1 apps to use the angular 1 integrations (`$ionicPush`, etc.) instead of the vanilla ES5 classes (`Ionic.Push()`). 
 * We are removing development push (dev_push). We felt it only really brought confusion when setting up push. Our docs will only support setting up native push notifications.
 * We are deprecating `onRegister`, `onNotification`, and `onError` from the push configuration. Going forward, the event emitter should be used. See the docs.
 * Analytics was removed from the client. A separate analytics solution will be reintroduced soon.
