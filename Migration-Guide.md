@@ -94,6 +94,14 @@ $ionicEventEmitter.on('push:notification', function(data) {
 });
 ```
 
+`$ionicPush.register` now uses a promise, not a callback (to be consistent). Here's how to register and save a token:
+
+```javascript
+$ionicPush.register().then(function(token) {
+  return $ionicPush.saveToken(token);
+}).then( ... );
+```
+
 ## Deploy Changes
 
 Because we switched to using standard Promise objects, the progress notification must be done a way other than a third callback of the `then` function. `$ionicDeploy.download()`, `$ionicDeploy.extract()`, and `$ionicDeploy.update()` all take an option for an `onProgress` callback:
