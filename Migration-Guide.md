@@ -1,4 +1,4 @@
-This is a migration guide for existing Ionic v1 apps. The `ionic-platform-web-client` is deprecated and being replaced with `@ionic/cloud` on npm. The update brings a much simpler config system as well as some breaking changes.
+This is a migration guide for existing Ionic v1 apps to migrate from the deprecated `ionic-platform-web-client` to `@ionic/cloud`. The update brings a much simpler config system as well as some breaking changes.
 
 
 ***
