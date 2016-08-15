@@ -102,7 +102,7 @@ $ionicPush.register().then(function(token) {
 ## Deploy Changes
 
 * **`$ionicDeploy.update()` was removed** - We felt it was harmful to have the download, extraction, and redirection process all in one method as it is a poor app experience. The deploy steps must now be done manually at the times you determine best for your app. See the docs.
-* `$ionicDeploy.watch()` was removed - if you want to spam us you can make your own polling loop. =)
+* `$ionicDeploy.watch()`/`$ionicDeploy.unwatch()` removed - if you want to spam us you can make your own polling loop. =)
 * `$ionicDeploy.getVersions()` was renamed to `$ionicDeploy.getSnapshots()`
 * `$ionicDeploy.deleteVersion()` was renamed to `$ionicDeploy.deleteSnapshot()`
 * `$ionicDeploy.setChannel(tag)` was removed - just set the `$ionicDeploy.channel` property. See the docs.
