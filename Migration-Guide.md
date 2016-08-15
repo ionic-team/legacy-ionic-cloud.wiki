@@ -101,20 +101,10 @@ $ionicPush.register().then(function(token) {
 
 ## Deploy Changes
 
-* `$ionicDeploy.setChannel(tag)` was removed - just set the `$ionicDeploy.channel` property
+* **`$ionicDeploy.update()` was removed** - We felt it was harmful to have the download, extraction, and redirection process all in one method as it is a poor app experience. The deploy steps must now be done manually at the times you determine best for your app. See the docs.
+* `$ionicDeploy.watch()` was removed - if you want to spam us you can make your own polling loop. =)
+* `$ionicDeploy.getVersions()` was renamed to `$ionicDeploy.getSnapshots()`
+* `$ionicDeploy.deleteVersion()` was renamed to `$ionicDeploy.deleteSnapshot()`
+* `$ionicDeploy.setChannel(tag)` was removed - just set the `$ionicDeploy.channel` property. See the docs.
 
-Because we switched to using standard Promise objects, the progress notification must be done a way other than a third callback of the `then` function. `$ionicDeploy.download()`, `$ionicDeploy.extract()`, and `$ionicDeploy.update()` all take an option for an `onProgress` callback:
-
-```javascript
-$scope.doUpdate = function() {
-  function onProgress(p) {
-    console.log("deploy progress (0 to 100):", p);
-  }
-
-  $ionicDeploy.update({'onProgress': onProgress}).then(function(res) {
-    console.log("deploy finished!", res);
-  }, function(err) {
-    console.log("deploy error", err);
-  });
-};
-```
+Because we switched to using standard Promise objects, the progress notification must be done a way other than a third callback of the `then` function. `$ionicDeploy.download()` and `$ionicDeploy.extract()` take an option for an `onProgress` callback. See the docs.
