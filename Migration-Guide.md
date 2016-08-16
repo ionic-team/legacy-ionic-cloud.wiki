@@ -72,6 +72,7 @@ The `load(id)`, `save()`, and `delete()` methods all exist on `$ionicUser` and a
 ## Auth Changes
 
 * The last two parameters of `login` have been swapped (options is now last so that it may be excluded, because options are optional). For example, instead of `login('basic', {'remember': true}, details)`, it's `login('basic', details, {'remember': true})`
+* `login()` no longer resolves with the user reference. `$ionicUser` will always be the active user.
 * The `'remember': true` option is now the default. You can pass `{'remember': false}` if you want the user session to persist in session storage instead of local storage.
 
 ## Push Changes
