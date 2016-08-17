@@ -102,6 +102,7 @@ $ionicPush.register().then(function(token) {
 
 ## Deploy Changes
 
+* Update `ionic-plugin-deploy` to 0.6.0 or later (make sure the `cordova.js` include is uncommented in your `index.html`)
 * **`$ionicDeploy.update()` was removed** - We felt it was harmful to have the download, extraction, and redirection process all in one method as it is a poor app experience. The deploy steps must now be done manually at the times you determine best for your app. See the docs.
 * `$ionicDeploy.watch()`/`$ionicDeploy.unwatch()` removed - if you want to spam us you can make your own polling loop. =)
 * `$ionicDeploy.getVersions()` was renamed to `$ionicDeploy.getSnapshots()`
