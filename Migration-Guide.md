@@ -41,7 +41,7 @@ Include it in index.html (delete the existing `ionic-platform-web-client` includ
 <script src="lib/ionic-cloud.min.js"></script>
 ```
 
-With the new config system, you now have to manually supply the config. In `app.js`, fill in your app id (and gcm key if you’re using push). Don’t forget to change the module names from `ionic.service.core`, `ionic.serve.push`, etc. to just `ionic.cloud`. As for your `.io-config.json` file, we recommend deleting it. It is no longer necessary.
+With the new config system, you now have to manually supply the config. In `app.js`, fill in your app ID (and sender ID, the GCM project number, if you’re using push). Don’t forget to change the module names from `ionic.service.core`, `ionic.serve.push`, etc. to just `ionic.cloud`. As for your `.io-config.json` file, we recommend deleting it. It is no longer necessary.
 
 ```javascript
 angular.module('my-app', ['ionic', 'ionic.cloud'])
