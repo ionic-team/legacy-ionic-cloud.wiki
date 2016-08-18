@@ -49,7 +49,10 @@ angular.module('my-app', ['ionic', 'ionic.cloud'])
 .config(function($ionicCloudProvider) {
   $ionicCloudProvider.init({
     "core": {
-      "app_id": "YOUR-APP-ID"
+      "app_id": "APP_ID"
+    },
+    "push": {
+      "sender_id": "GCM_PROJECT_NUMBER"
     }
   });
 })
