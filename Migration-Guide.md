@@ -38,7 +38,7 @@ $ cp node_modules/@ionic/cloud/dist/bundle/ionic.cloud.min.js www/lib
 Include it in index.html (delete the existing `ionic-platform-web-client` include and leave `cordova.js` commented out):
 
 ```html
-<script src="lib/ionic-cloud.min.js"></script>
+<script src="lib/ionic.cloud.min.js"></script>
 ```
 
 With the new config system, you now have to manually supply the config. In `app.js`, fill in your app ID (and sender ID, the GCM project number, if you’re using push). Don’t forget to change the module names from `ionic.service.core`, `ionic.serve.push`, etc. to just `ionic.cloud`. As for your `.io-config.json` file, we recommend deleting it. It is no longer necessary.
