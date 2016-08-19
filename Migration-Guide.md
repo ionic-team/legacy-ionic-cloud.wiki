@@ -23,19 +23,22 @@ This is a migration guide for existing Ionic v1 apps to migrate from the depreca
 
 ## Steps:
 
-Install the Cloud Client from npm:
+* Install the Cloud Client from npm:
 
 ```bash
 $ npm install --save @ionic/cloud
 ```
 
-Copy the distribution file into your project (you can delete the `lib/ionic-platform-web-client` directory):
+* Copy the distribution file into your project (you can delete the `lib/ionic-platform-web-client` directory):
 
 ```bash
 $ cp node_modules/@ionic/cloud/dist/bundle/ionic.cloud.min.js www/lib
 ```
 
-Include it in index.html (delete the existing `ionic-platform-web-client` include and leave `cordova.js` commented out):
+* In your `index.html` file
+    * Delete the existing include to `ionic-platform-web-client`.
+    * Uncomment the include to `cordova.js` (the new deploy plugin now requires it be added back)
+    * Include the new cloud client:
 
 ```html
 <script src="lib/ionic.cloud.min.js"></script>
